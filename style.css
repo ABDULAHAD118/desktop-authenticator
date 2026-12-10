@@ -28,3 +28,5 @@ h2 { font-size: 22px; margin: 48px 0 12px; }
 .grid span, .small { color: var(--muted); font-size: 15px; }
 ol li, ul li { margin: 6px 0; }
 footer { border-top: 1px solid var(--line); padding: 24px 0; color: var(--muted); font-size: 15px; }
+table { width: 100%; border-collapse: collapse; margin: 1em 0; font-size: .95em; }
+th, td { text-align: left; vertical-align: top; padding: .5em .6em; border-bottom: 1px solid color-mix(in srgb, currentColor 18%, transparent); }

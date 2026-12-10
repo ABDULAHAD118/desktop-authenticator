@@ -19,6 +19,16 @@
 
     <p>Desktop Authenticator ("the app") is a desktop app for macOS and Windows that shows 2-step verification codes. This policy explains what data the app handles and where it goes. In short: your accounts stay on your computer, and are only copied to your own Google Drive, encrypted, if you turn on sync.</p>
 
+    <h2>Summary of data the app handles</h2>
+    <table>
+      <tr><th>Data</th><th>Why</th><th>Where it is kept</th></tr>
+      <tr><td>Your 2-step verification accounts (name, website, secret key, code settings)</td><td>To generate sign-in codes</td><td>Encrypted on your computer; if you turn on sync, also in your own Google Drive, encrypted with your passphrase</td></tr>
+      <tr><td>Your Google account email address (only if you sign in)</td><td>To show which Google account is syncing</td><td>Encrypted on your computer</td></tr>
+      <tr><td>Google sign-in token (only if you sign in)</td><td>To read and write the app's sync file in your Google Drive</td><td>Encrypted on your computer</td></tr>
+      <tr><td>Camera or screen image (only when you scan a QR code)</td><td>To read the QR code</td><td>Processed in memory, never saved or sent</td></tr>
+    </table>
+    <p>The app collects no other personal data. The developer never receives any of the data above.</p>
+
     <h2>Data stored on your computer</h2>
     <p>For each account you add, the app stores its name, issuer (website name), secret key and code settings. This data is encrypted with your operating system's secure storage (Keychain on macOS, Data Protection API on Windows) and saved only on your computer. Codes are generated on your computer, without contacting any server.</p>
 
@@ -32,6 +42,19 @@
       <li><b>Access to the app's own folder in Google Drive</b> (<code>drive.appdata</code>): used to store one file containing your accounts. This is a hidden folder only this app can use. The app cannot see, open or change any of your other Google Drive files.</li>
     </ul>
     <p>Before upload, your accounts are encrypted on your computer with AES-256-GCM, using a key derived from a sync passphrase you choose. The passphrase is never sent anywhere, so neither Google nor the developer can read the file. Your Google sign-in token is stored encrypted on your computer and used only to reach Google Drive.</p>
+    <h3>How Google user data is used</h3>
+    <ul>
+      <li>Your email address is used only to display the signed-in account in the app.</li>
+      <li>Google Drive access is used only to save, read and update the app's one encrypted sync file, so your accounts stay the same on each computer where you sign in.</li>
+      <li>Google user data is not used for advertising, analytics, profiling, or training AI or machine-learning models.</li>
+    </ul>
+
+    <h3>How Google user data is shared</h3>
+    <p>Google user data is not shared with, sold to, or transferred to the developer or any third party. It moves only between your computer and your own Google account.</p>
+
+    <h3>Storage, security and retention</h3>
+    <p>Data on your computer is encrypted by your operating system's secure storage and kept until you remove the accounts, sign out, or uninstall the app. Your Drive sync file is encrypted with AES-256-GCM before upload and kept in your Google Drive until you delete it (see "Deleting your data" below). All connections to Google use HTTPS.</p>
+
     <p>Desktop Authenticator's use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
     <h2>What the app does not do</h2>
